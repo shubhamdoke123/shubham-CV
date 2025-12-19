@@ -1,0 +1,50 @@
+$font-main: Arial, Helvetica, sans-serif;
+$bg: #f5f7fa;
+$text-dark: #222;
+$primary: #2563eb;
+$radius: 12px;
+
+body {
+  font-family: $font-main;
+  background: $bg;
+  color: $text-dark;
+}
+
+.resume {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+}
+
+.profile {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+
+  img {
+    width: 120px;
+    border-radius: 50%;
+  }
+}
+
+.section {
+  margin-top: 32px;
+
+  h3 {
+    color: $primary;
+    margin-bottom: 12px;
+  }
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: $radius;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
